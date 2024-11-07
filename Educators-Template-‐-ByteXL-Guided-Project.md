@@ -1,3 +1,6 @@
+**AI-Based Tourist Guide: **
+The AI-Based Tourist Guide project is an innovative travel assistance tool tailored to help solo and group travelers navigate unfamiliar cities effortlessly. This guide leverages artificial intelligence and geolocation technologies to provide travelers with curated lists of top attractions, detailed travel routes, and local transportation options, making city exploration smooth and informative. Whether a user is a solo adventurer or part of a group, this guide offers personalized recommendations to enhance their travel experience by helping them discover key attractions and hidden gems.
+
 **Prerequisites:**
 Programming (preferably in Python or JavaScript).
 Web technologies like HTML, CSS, and JavaScript.
